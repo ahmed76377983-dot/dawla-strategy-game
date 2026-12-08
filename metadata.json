@@ -1,0 +1,6 @@
+{
+  "name": "دولة - Dawla Strategy Game",
+  "description": "A polished Arabic-first geopolitical strategy game (President Simulator) inspired by MA 2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
